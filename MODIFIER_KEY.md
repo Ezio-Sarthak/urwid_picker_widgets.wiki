@@ -1,7 +1,8 @@
 Represents modifier keys such as **ctrl**, **shift** and so on. 
- 
+
 Not every combination of modifier and key is useful.
 
+The original creator of this library is [AFoeee](https://github.com/AFoeee).
 
 ***
 

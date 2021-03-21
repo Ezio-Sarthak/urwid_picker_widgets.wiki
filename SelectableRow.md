@@ -1,4 +1,4 @@
-Wraps [`urwid.Columns`](http://urwid.org/reference/widget.html#columns) to make it selectable and adds behavior.
+Wraps [`urwid.Columns`](http://urwid.org/reference/widget.html#columns) to make it selectable and adds behavior. The original creator of this library is [AFoeee](https://github.com/AFoeee).
 
 ![Demonstration of SelectableRow](images/selectable_row/selectable_row.png)
 

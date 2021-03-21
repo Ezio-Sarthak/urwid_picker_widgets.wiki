@@ -2,6 +2,7 @@ Serves as a selector for integer numbers.
 
 ![Demonstration of IntegerPicker](images/integer_picker/integer_picker.png)
 
+The original creator of this library is [AFoeee](https://github.com/AFoeee).
 
 ***
 

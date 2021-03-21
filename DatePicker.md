@@ -1,4 +1,4 @@
-It seems that the python library [`urwid`](http://urwid.org/index.html) does not include a date picker (state of 2018). Therefore I wrote a (rudimentary) one.
+It seems that the python library [`urwid`](http://urwid.org/index.html) did not include a date picker (state of 2018). The original creator of this library is [AFoeee](https://github.com/AFoeee).
 
 ![Demonstration of DatePicker](images/date_picker/date_picker.png)
 
@@ -36,7 +36,7 @@ It seems that the python library [`urwid`](http://urwid.org/index.html) does not
    13. [Other ratio](#other-ratio)
    14. [ISO-8601 + Styled + Compact](#iso-8601--styled--compact)
    15. [Labeled Pickers](#labeled-pickers)
-   16. [Rest of 2018](#rest-of-2018)
+   16. [Rest of 2021](#rest-of-2021)
 4. [Design Decisions](#design-decisions)
 
 
@@ -443,17 +443,17 @@ To quit the test program, press **ctrl + c**.
 
 ![Demonstraion of example 'Labeled pickers'](images/date_picker/labeled_pickers.png)
 
-## Rest of 2018
+## Rest of 2021
 
-    year = urwid.Filler(urwid.Text("2018", "center"))
+    year = urwid.Filler(urwid.Text("2021", "center"))
     boxed_year = urwid.BoxAdapter(year, 3)
 
-    dp = DatePicker(datetime.date(2018, 2, 20),
+    dp = DatePicker(datetime.date(2021, 3, 21),
                     date_range=DatePicker.RANGE.ONLY_FUTURE,
                     columns=(DatePicker.PICKER.DAY, DatePicker.PICKER.MONTH, boxed_year),
                     highlight_prop=("reveal_focus", None))        # By default, the focused picker is not highlighted!
 
-![Demonstraion of example 'Rest of 2018'](images/date_picker/rest_of_2018.png)
+![Demonstraion of example 'Rest of 2021'](images/date_picker/rest_of_2021.png)
 
 
 ***
@@ -468,7 +468,7 @@ To quit the test program, press **ctrl + c**.
 * Since there are different needs regarding the appearance of the day picker, an iterable can be passed to the constructor parameter `day_format`, which allows a customization of the presentation.
 
 * The constructor parameter `columns` expects an `iterable`. It gets cloned and all [`DatePicker.PICKER`](#datepickerpicker) values get replaced by their corresponding picker. The modified `iterable` is then passed to [`urwid.Columns`](http://urwid.org/reference/widget.html#columns).  
-This allows it to inject other widgets into the date picker. See example [Labeled pickers](#labeled-pickers) or [Rest of 2018](#rest-of-2018).
+This allows it to inject other widgets into the date picker. See example [Labeled pickers](#labeled-pickers) or [Rest of 2021](#rest-of-2021).
 
 * To allow the selection of values even when the surrounding widget uses the same navigation keys, a [`MODIFIER_KEY`](./MODIFIER_KEY) can be passed. If so the widget will only  respond to the key stroke if the appropriate modifier is additionally pressed (**up** -> **ctrl up**).
 

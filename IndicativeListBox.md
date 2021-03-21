@@ -4,6 +4,7 @@ A [`urwid.ListBox`](http://urwid.org/reference/widget.html#listbox) does not mak
 
 In addition, the behavior has been changed so that the widget is more useful in combination with (vertical) containers such as [`urwid.Pile`](http://urwid.org/reference/widget.html#pile).
 
+The original creator of this library is [AFoeee](https://github.com/AFoeee).
 
 ***
 
