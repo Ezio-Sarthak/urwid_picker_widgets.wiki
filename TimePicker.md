@@ -1,6 +1,6 @@
 Python library [`urwid`](http://urwid.org/index.html) does not include a time picker (state of 2021). Therefore I wrote (rudimentary) one.
 
-![Demonstration of TimePicker](images/time_picker/minimal.png)
+![Demonstration of TimePicker](images/time_picker/time_picker.png)
 
 
 ***
